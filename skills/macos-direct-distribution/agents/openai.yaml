@@ -1,0 +1,4 @@
+interface:
+  display_name: "macOS Direct Distribution"
+  short_description: "Sign, notarize, verify, and ship macOS software"
+  default_prompt: "Use $macos-direct-distribution to prepare and verify this macOS release for direct distribution."
